@@ -3,8 +3,8 @@ module github.com/go-widgets/mvvmtk
 go 1.27.4
 
 require (
-	github.com/go-widgets/mvvm v0.15.0
-	github.com/go-widgets/toolkit v0.440.1
+	github.com/go-widgets/mvvm v0.16.0
+	github.com/go-widgets/toolkit v0.440.6
 )
 
 require (
